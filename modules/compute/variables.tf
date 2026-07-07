@@ -1,0 +1,11 @@
+variable "resource_group_name" { type = string }
+variable "location" { type = string }
+variable "network_interface_name" { type = string }
+variable "subnet_id" { type = string }
+variable "public_ip_id" { type = string }
+variable "machine_size" { type = string }
+variable "admin_username" { type = string }
+variable "admin_password" { type = string }
+variable "cloudinit_content_base64" { type = string }
+variable "vm_name" { type = string }
+variable "disk_size_gb" { type = number }

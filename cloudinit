@@ -1,0 +1,12 @@
+#cloud-config
+package_upgrade: true
+packages:
+  - nginx
+write_files:
+  - path: /etc/sudoers.d/miro0o
+    permissions: '0440'
+    content: |
+      miro0o ALL=(ALL) NOPASSWD:ALL
+runcmd:
+  - systemctl enable nginx
+  - systemctl start nginx
